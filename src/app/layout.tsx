@@ -20,11 +20,10 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Aura Gaia Festival — Em breve",
-  description:
-    "Aura Gaia Festival · Música, natureza e experiências que reorganizam o corpo, a mente e as conexões humanas. Em breve.",
+  description: "Aura Gaia Festival. Em breve.",
   openGraph: {
-    title: "Aura Gaia Festival — Em breve",
-    description: "Aura Gaia Festival · Em breve.",
+    title: "Aura Gaia Festival",
+    description: "Em breve.",
   },
 };
 

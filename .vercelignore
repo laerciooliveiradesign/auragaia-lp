@@ -1,0 +1,23 @@
+# originais de imagem (versões otimizadas em /img/*-webp/)
+public/img/sensorial.jpeg
+public/img/sensorial-novo.jpeg
+public/img/sensorial.JPG
+public/img/espaco-gaia/
+public/img/espaco-gaia-novo/
+public/img/*.zip
+
+# imagens legadas não utilizadas
+public/img/Portal Gaia_*.jpg
+public/img/Portal Gaia_*.jpeg
+public/img/colorful-fantastical-depiction-brain.*
+public/img/saude-mental.*
+public/img/vip-espaco.*
+public/img/brain-slide*
+public/img/natureza-slide*
+public/img/gaya_*
+
+# build/source folders comuns
+node_modules
+.next
+out
+.git

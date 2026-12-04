@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
+import { useId } from "react";
 
 interface AuraIconProps {
   size?: number;
@@ -15,9 +16,13 @@ export function AuraIcon({
   animated = true,
   variant = "aurora",
 }: AuraIconProps) {
+  // ID único por instância para evitar conflito quando há múltiplos AuraIcon no DOM
+  const reactId = useId();
+  const gradientId = `aurora-gradient-${reactId.replace(/[:]/g, "")}`;
+
   const fillAttr =
     variant === "aurora"
-      ? "url(#aurora-gradient)"
+      ? `url(#${gradientId})`
       : variant === "creme"
       ? "var(--color-creme)"
       : "var(--color-violeta-deep)";
@@ -35,7 +40,7 @@ export function AuraIcon({
     >
       <defs>
         <linearGradient
-          id="aurora-gradient"
+          id={gradientId}
           x1="720"
           y1="520"
           x2="1200"

@@ -67,3 +67,25 @@ export const PlusIcon = ({ className = "" }: Props) => (
     <path d="M12 5v14M5 12h14" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
   </svg>
 );
+
+export const HeartPulseIcon = ({ className = "" }: Props) => (
+  <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" className={className}>
+    <path d="M24 40c-7-5-16-12-16-21a8 8 0 0116-3 8 8 0 0116 3c0 9-9 16-16 21z" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M10 23h6l3-6 4 12 3-6h12" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" opacity="0.7" />
+  </svg>
+);
+
+export const WindIcon = ({ className = "" }: Props) => (
+  <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" className={className}>
+    <path d="M6 18h22a5 5 0 100-10 5 5 0 00-4 2" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
+    <path d="M6 28h30a5 5 0 110 10 5 5 0 01-4-2" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
+    <path d="M6 23h18" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" opacity="0.6" />
+  </svg>
+);
+
+export const SparkIcon = ({ className = "" }: Props) => (
+  <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" className={className}>
+    <path d="M24 6v10M24 32v10M6 24h10M32 24h10M12 12l6 6M30 30l6 6M36 12l-6 6M18 30l-6 6" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
+    <circle cx="24" cy="24" r="4" stroke="currentColor" strokeWidth="1.2" />
+  </svg>
+);

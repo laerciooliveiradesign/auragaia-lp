@@ -8,6 +8,8 @@ const nextConfig: NextConfig = {
     return [
       { source: "/apresentacao-comercial", destination: `${APRESENTACAO_URL}/` },
       { source: "/apresentacao-comercial/:path*", destination: `${APRESENTACAO_URL}/:path*` },
+      { source: "/apresentacao-geral", destination: `${APRESENTACAO_URL}/apresentacao-geral.html` },
+      { source: "/apresentacao-geral/:path*", destination: `${APRESENTACAO_URL}/apresentacao-geral/:path*` },
     ];
   },
 };
